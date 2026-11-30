@@ -1,6 +1,51 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-11-29T23:58:09+00:00",
+      "category": "AX · 블로그",
+      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of…",
+      "tags": [
+        "agent",
+        "llm",
+        "claude",
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-11-30",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-11-29T22:28:22+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng,…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-11-30",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-11-28T02:50:55+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-11-29",
       "title": "v2.4.0",
@@ -569,56 +614,6 @@
         "tool",
         "prompt",
         "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-11-24",
-      "title": "datasette-agent 0.7a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-11-24T03:45:57+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette-agent 0.7a1 I small improvement to Datasette Agent : chat sessions can open an iframe side panel, and that panel can then navigate to different pages. This…",
-      "tags": [
-        "agent",
-        "rag",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-11-24",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-11-23T23:40:49+00:00",
-      "category": "AX · 블로그",
-      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer…",
-      "tags": [
-        "agent",
-        "llm",
-        "openai",
-        "model"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Ladybird's first alpha release",
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-11-23T21:46:35+00:00",
-      "category": "AX · 블로그",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript,…",
-      "tags": [
-        "agent",
-        "eval",
-        "llm",
-        "claude"
       ],
       "keyPoints": []
     }
