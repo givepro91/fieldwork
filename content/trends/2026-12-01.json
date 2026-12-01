@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "date": "2026-12-01",
+      "title": "v2.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-11-30T19:30:21Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add api_key_requester_unconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the user_profile_cleared error code to…",
+      "tags": [
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-01",
+      "title": "v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-11-30T22:30:49Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one…",
+      "tags": [
+        "agent",
+        "mcp",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-01",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-11-30T19:57:27+00:00",
+      "category": "AX · 블로그",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm…",
+      "tags": [
+        "claude",
+        "tool"
+      ],
+      "keyPoints": []
+    }
+  ]
+}
