@@ -1,6 +1,107 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-07T18:36:26Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer…",
+      "tags": [
+        "agent",
+        "rag",
+        "llm",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-07T21:23:46Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-07T23:57:32+00:00",
+      "category": "AX · 블로그",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other…",
+      "tags": [
+        "agent",
+        "llm",
+        "openai",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "category": "AX · 블로그",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had…",
+      "tags": [
+        "llm",
+        "claude",
+        "model",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-07T07:03:41+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .…",
+      "tags": [
+        "llm",
+        "model",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-08",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-07T05:33:18+00:00",
+      "category": "AX · 블로그",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into…",
+      "tags": [
+        "agent",
+        "llm",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-07",
       "title": "v2.15.0",
@@ -514,96 +615,6 @@
       "tags": [
         "openai"
       ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-02T23:59:03+00:00",
-      "category": "AX · 블로그",
-      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a…",
-      "tags": [],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-03",
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-02T20:09:05+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many…",
-      "tags": [
-        "rag",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-02",
-      "title": "v2.16.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "source": "Anthropic",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-01T16:38:55Z",
-      "category": "Anthropic / Claude",
-      "summary": "Features api: add support for Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready error code tools: add max_concurrent_calls to the session tool runner and the…",
-      "tags": [
-        "agent",
-        "rag",
-        "claude",
-        "model"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-02",
-      "title": "v2.1.334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "source": "Claude Code",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-01T22:12:28Z",
-      "category": "Anthropic / Claude",
-      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows:…",
-      "tags": [
-        "agent",
-        "mcp",
-        "rag",
-        "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-02",
-      "title": "v2.1.331",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-      "source": "Claude Code",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-11-23T21:34:41Z",
-      "category": "Anthropic / Claude",
-      "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added…",
-      "tags": [
-        "agent",
-        "mcp",
-        "llm",
-        "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "tags": [],
       "keyPoints": []
     }
   ]
