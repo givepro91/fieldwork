@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "date": "2026-12-13",
+      "title": "v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-07T18:36:26Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer…",
+      "tags": [
+        "agent",
+        "rag",
+        "llm",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-13",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-07T21:23:46Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-12T23:54:53+00:00",
+      "category": "AX · 블로그",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette,…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-13",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-12T23:35:39+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a…",
+      "tags": [
+        "openai",
+        "release"
+      ],
+      "keyPoints": []
+    }
+  ]
+}
