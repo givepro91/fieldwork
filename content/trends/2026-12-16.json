@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "date": "2026-12-16",
+      "title": "v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-15T20:07:02Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text…",
+      "tags": [
+        "agent",
+        "mcp",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "openai",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "v2.5.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-11-27T21:07:33Z",
+      "category": "GitHub · MCP",
+      "summary": "Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade mcp-server-git to 2026.11.18, @modelcontextprotocol/server-filesystem to 2.4.0 and…",
+      "tags": [
+        "mcp",
+        "rag",
+        "model",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-16T05:30:37+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-15T23:54:07+00:00",
+      "category": "AX · 블로그",
+      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites…",
+      "tags": [
+        "agent",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-15T22:58:14+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See…",
+      "tags": [
+        "agent",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-15T22:50:58+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "tags": [
+        "agent",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-16",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-15T22:27:05+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    }
+  ]
+}
