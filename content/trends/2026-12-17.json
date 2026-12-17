@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "date": "2026-12-17",
+      "title": "v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-16T16:42:17Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside…",
+      "tags": [
+        "rag",
+        "model",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-09T18:49:16Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains…",
+      "tags": [
+        "agent",
+        "rag",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-16T23:15:14Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-16T19:45:09Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-16T18:15:07Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at…",
+      "tags": [
+        "agent",
+        "mcp",
+        "llm",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.8.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-12-11T08:00:33Z",
+      "category": "GitHub · MCP",
+      "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.4.1 npm unchanged @modelcontextprotocol/server-filesystem 2.4.3 npm published…",
+      "tags": [
+        "mcp",
+        "model",
+        "tool",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "v2.6.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-11-27T09:58:10Z",
+      "category": "GitHub · MCP",
+      "summary": "Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade mcp-server-git to 2026.11.27,…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-16T23:54:15+00:00",
+      "category": "AX · 블로그",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data…",
+      "tags": [
+        "agent",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-16T22:17:40+00:00",
+      "category": "AX · 블로그",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "tags": [
+        "llm"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-17",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-16T16:35:00+00:00",
+      "category": "AX · 블로그",
+      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean…",
+      "tags": [],
+      "keyPoints": []
+    }
+  ]
+}
