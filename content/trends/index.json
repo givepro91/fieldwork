@@ -1,6 +1,195 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "title": "v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-18T18:43:12Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-18T20:34:55Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work…",
+      "tags": [
+        "agent",
+        "mcp",
+        "llm",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "agent",
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [
+        "rag",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "v2.9.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-12-18T07:16:33Z",
+      "category": "GitHub · MCP",
+      "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.5.0 npm published @modelcontextprotocol/server-filesystem 2.5.0 npm published…",
+      "tags": [
+        "mcp",
+        "rag",
+        "model",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-18T21:31:00+00:00",
+      "category": "AX · 블로그",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-18T19:58:31+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-18T19:54:46+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-18T17:30:39+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-18T15:33:37+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-18",
       "title": "v2.20.0",
@@ -396,198 +585,6 @@
       "category": "OpenAI · 모델사",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "tags": [],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "v2.5.0",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
-      "source": "MCP Servers",
-      "sourceCategory": "GitHub · MCP",
-      "publishedAt": "2026-11-27T21:07:33Z",
-      "category": "GitHub · MCP",
-      "summary": "Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade mcp-server-git to 2026.11.18, @modelcontextprotocol/server-filesystem to 2.4.0 and…",
-      "tags": [
-        "mcp",
-        "rag",
-        "model",
-        "tool"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-16T05:30:37+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in…",
-      "tags": [
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-15T23:54:07+00:00",
-      "category": "AX · 블로그",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites…",
-      "tags": [
-        "agent",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-15T22:58:14+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See…",
-      "tags": [
-        "agent",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-15T22:50:58+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-      "tags": [
-        "agent",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-15T22:27:05+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your…",
-      "tags": [
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "v2.21.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-      "source": "Anthropic",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-14T20:12:18Z",
-      "category": "Anthropic / Claude",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat…",
-      "tags": [
-        "agent",
-        "mcp",
-        "rag",
-        "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "v2.1.347",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "source": "Claude Code",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-14T19:55:28Z",
-      "category": "Anthropic / Claude",
-      "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an…",
-      "tags": [
-        "agent",
-        "mcp",
-        "eval",
-        "llm"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "tags": [
-        "agent"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "tags": [
-        "openai"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "tags": [],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "tags": [
-        "openai"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "tags": [
-        "agent"
-      ],
       "keyPoints": []
     }
   ]
