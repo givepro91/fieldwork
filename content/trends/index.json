@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-20T22:50:17+00:00",
+      "category": "AX · 블로그",
+      "summary": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that…",
+      "tags": [
+        "tool",
+        "release"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-20",
       "title": "v2.21.0",
@@ -578,23 +593,6 @@
       "category": "AX · 블로그",
       "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean…",
       "tags": [],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-16",
-      "title": "v2.1.348",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "source": "Claude Code",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-15T20:07:02Z",
-      "category": "Anthropic / Claude",
-      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text…",
-      "tags": [
-        "agent",
-        "mcp",
-        "claude",
-        "model"
-      ],
       "keyPoints": []
     }
   ]
