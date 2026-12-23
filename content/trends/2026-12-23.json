@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "date": "2026-12-23",
+      "title": "v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-22T18:33:11Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and…",
+      "tags": [
+        "rag",
+        "claude",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-23T03:05:04Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-22T18:45:18Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-22T05:55:45Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags": [
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "sourceCategory": "OpenAI · 모델사",
+      "publishedAt": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "category": "OpenAI · 모델사",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "openai"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "v2.8.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-12-11T08:00:33Z",
+      "category": "GitHub · MCP",
+      "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.4.1 npm unchanged @modelcontextprotocol/server-filesystem 2.4.3 npm published…",
+      "tags": [
+        "mcp",
+        "model",
+        "tool",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "v2.6.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-11-27T09:58:10Z",
+      "category": "GitHub · MCP",
+      "summary": "Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade mcp-server-git to 2026.11.27,…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-22T23:58:27+00:00",
+      "category": "AX · 블로그",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-22T23:57:20+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was…",
+      "tags": [
+        "claude",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-22T23:53:09+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "tags": [
+        "llm",
+        "claude",
+        "model",
+        "release"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-23",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-22T23:49:26+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release…",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    }
+  ]
+}
