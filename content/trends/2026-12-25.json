@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "date": "2026-12-25",
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-24T03:55:01Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-25",
+      "title": "v2.9.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2026-12-18T07:16:33Z",
+      "category": "GitHub · MCP",
+      "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.5.0 npm published @modelcontextprotocol/server-filesystem 2.5.0 npm published…",
+      "tags": [
+        "mcp",
+        "rag",
+        "model",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-24T22:58:15+00:00",
+      "category": "AX · 블로그",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT…",
+      "tags": [],
+      "keyPoints": []
+    }
+  ]
+}
