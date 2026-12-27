@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "title": "v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-18T18:43:12Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "claude"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-26T05:10:47+00:00",
+      "category": "AX · 블로그",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our…",
+      "tags": [
+        "llm",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-27",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-25T08:57:27+00:00",
+      "category": "AX · 블로그",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "tags": [
+        "release"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-26",
       "title": "v2.10.0",
@@ -542,52 +589,6 @@
         "mcp",
         "rag",
         "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-20",
-      "title": "v2.5.0",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
-      "source": "MCP Servers",
-      "sourceCategory": "GitHub · MCP",
-      "publishedAt": "2026-11-27T21:07:33Z",
-      "category": "GitHub · MCP",
-      "summary": "Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade mcp-server-git to 2026.11.18, @modelcontextprotocol/server-filesystem to 2.4.0 and…",
-      "tags": [
-        "mcp",
-        "rag",
-        "model",
-        "tool"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-20",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-19T23:56:01+00:00",
-      "category": "AX · 블로그",
-      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the…",
-      "tags": [
-        "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-19T21:53:24+00:00",
-      "category": "AX · 블로그",
-      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged…",
-      "tags": [
-        "agent",
-        "llm"
       ],
       "keyPoints": []
     }
