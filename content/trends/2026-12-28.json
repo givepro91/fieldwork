@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "date": "2026-12-28",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T12:25:25+00:00",
+      "category": "AX · 블로그",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T11:54:04+00:00",
+      "category": "AX · 블로그",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I…",
+      "tags": [
+        "agent",
+        "llm",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-28",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T10:05:56+00:00",
+      "category": "AX · 블로그",
+      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that…",
+      "tags": [
+        "agent",
+        "prompt"
+      ],
+      "keyPoints": []
+    }
+  ]
+}

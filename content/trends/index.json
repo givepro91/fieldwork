@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T12:25:25+00:00",
+      "category": "AX · 블로그",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T11:54:04+00:00",
+      "category": "AX · 블로그",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I…",
+      "tags": [
+        "agent",
+        "llm",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2026-12-28",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-27T10:05:56+00:00",
+      "category": "AX · 블로그",
+      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that…",
+      "tags": [
+        "agent",
+        "prompt"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-27",
       "title": "v2.23.0",
@@ -543,52 +586,6 @@
         "llm",
         "claude",
         "gemini"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-21T20:27:51+00:00",
-      "category": "AX · 블로그",
-      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the…",
-      "tags": [
-        "rag"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-21",
-      "title": "The Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-20T22:50:17+00:00",
-      "category": "AX · 블로그",
-      "summary": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that…",
-      "tags": [
-        "tool",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-20",
-      "title": "v2.21.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
-      "source": "Anthropic",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-14T20:12:18Z",
-      "category": "Anthropic / Claude",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat…",
-      "tags": [
-        "agent",
-        "mcp",
-        "rag",
-        "claude"
       ],
       "keyPoints": []
     }
