@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "v2.21.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
+      "source": "Anthropic",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-14T20:12:18Z",
+      "category": "Anthropic / Claude",
+      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat…",
+      "tags": [
+        "agent",
+        "mcp",
+        "rag",
+        "claude"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-28",
       "title": "Publishing Git repos with a static site generator",
@@ -569,23 +586,6 @@
         "llm",
         "claude",
         "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-21T23:47:39+00:00",
-      "category": "AX · 블로그",
-      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but…",
-      "tags": [
-        "eval",
-        "llm",
-        "claude",
-        "gemini"
       ],
       "keyPoints": []
     }
