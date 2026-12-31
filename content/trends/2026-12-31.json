@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-30T12:44:22+00:00",
+      "category": "AX · 블로그",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken,…",
+      "tags": [
+        "llm",
+        "gemini",
+        "model"
+      ],
+      "keyPoints": []
+    }
+  ]
+}
