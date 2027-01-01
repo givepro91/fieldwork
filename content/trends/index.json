@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2027-01-01T01:39:12+00:00",
+      "category": "AX · 블로그",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2027-01-01",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-31T23:47:39+00:00",
+      "category": "AX · 블로그",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as…",
+      "tags": [],
+      "keyPoints": []
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "category": "AX · 블로그",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier…",
+      "tags": [
+        "llm",
+        "openai",
+        "gemini",
+        "model"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2026-12-31",
       "title": "Quoting Helen Toner",
@@ -547,51 +588,6 @@
       "tags": [
         "llm",
         "claude"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "v2.1.354",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "source": "Claude Code",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-21T19:35:06Z",
-      "category": "Anthropic / Claude",
-      "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (…",
-      "tags": [
-        "agent",
-        "mcp",
-        "claude",
-        "model"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible…",
-      "tags": [
-        "openai"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "sourceCategory": "OpenAI · 모델사",
-      "publishedAt": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "category": "OpenAI · 모델사",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "tags": [
-        "model"
       ],
       "keyPoints": []
     }
