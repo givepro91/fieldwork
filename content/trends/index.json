@@ -1,6 +1,57 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "title": "v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "Claude Code",
+      "sourceCategory": "Anthropic / Claude",
+      "publishedAt": "2026-12-21T19:35:06Z",
+      "category": "Anthropic / Claude",
+      "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (…",
+      "tags": [
+        "agent",
+        "mcp",
+        "claude",
+        "model"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2027-01-02",
+      "title": "v2.11.0",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+      "source": "MCP Servers",
+      "sourceCategory": "GitHub · MCP",
+      "publishedAt": "2027-01-01T21:21:39Z",
+      "category": "GitHub · MCP",
+      "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.5.1 npm unchanged @modelcontextprotocol/server-filesystem 3.0.0 npm published…",
+      "tags": [
+        "mcp",
+        "rag",
+        "model",
+        "tool"
+      ],
+      "keyPoints": []
+    },
+    {
+      "date": "2027-01-02",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "sourceCategory": "AX · 블로그",
+      "publishedAt": "2027-01-01T23:58:18+00:00",
+      "category": "AX · 블로그",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The…",
+      "tags": [
+        "agent",
+        "eval",
+        "rag",
+        "llm"
+      ],
+      "keyPoints": []
+    },
     {
       "date": "2027-01-01",
       "title": "Quoting Ben Collins",
@@ -542,52 +593,6 @@
       "tags": [
         "claude",
         "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-23",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-22T23:53:09+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "tags": [
-        "llm",
-        "claude",
-        "model",
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-23",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source": "Simon Willison",
-      "sourceCategory": "AX · 블로그",
-      "publishedAt": "2026-12-22T23:49:26+00:00",
-      "category": "AX · 블로그",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release…",
-      "tags": [
-        "release"
-      ],
-      "keyPoints": []
-    },
-    {
-      "date": "2026-12-22",
-      "title": "v2.24.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-      "source": "Anthropic",
-      "sourceCategory": "Anthropic / Claude",
-      "publishedAt": "2026-12-21T19:31:37Z",
-      "category": "Anthropic / Claude",
-      "summary": "Features api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-named ID fields to more delete…",
-      "tags": [
-        "llm",
-        "claude"
       ],
       "keyPoints": []
     }
